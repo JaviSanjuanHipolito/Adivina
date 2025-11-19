@@ -1,0 +1,17 @@
+* {
+    text-align: center;
+    background-color: #74ebd5;
+    
+}
+
+button {
+    padding: 10px 20px;
+    margin-left: 10px;
+    font-size: 1rem;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
